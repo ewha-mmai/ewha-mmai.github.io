@@ -140,11 +140,6 @@ ninja.data = [{
           description: "",
           section: "Students",handler: () => {
               window.location.href = "/students/suyeon_cho/";
-            },},{id: "students-taein-ju",
-          title: 'Taein_ju',
-          description: "",
-          section: "Students",handler: () => {
-              window.location.href = "/students/taein_ju/";
             },},{id: "students-yeongeun-byeon",
           title: 'Yeongeun_byeon',
           description: "",
