@@ -91,16 +91,19 @@ latest_posts:
 </div>
 
 
-<b style="color: #225ca2">Multimodal AI Lab @ EWHA (PI: Jiyoung Lee)</b> focuses on developing robust and generalizable AI models that reason and generate information across multiple modalities—vision, audio, language, and robotics. 
-Our research spans multimodal large language models (MLLMs), agentic systems, robotics, multimodal generation, video understanding, 3D perception, cross-modal grounding, but not limited to. 
+<b style="color: #225ca2">Multimodal AI Lab @ EWHA (PI: Jiyoung Lee)</b> focuses on developing robust and generalizable AI models that reason and generate information across multiple modalities—vision, audio, language, touch, and robotics. 
+Our research spans, but is not limited to, multimodal LLMs&agents, audiovisual content generation, and omnimodal physical AI. 
 We build multimodal systems that learn with minimal supervision and perform reliably in diverse, real-world settings.
-We aim to push the boundaries of multimodal learning and create AGI that is creative, effective, and efficient.
+<!-- We aim to push the boundaries of multimodal learning and create AGI that is creative, effective, and efficient. -->
 
 
-**Recruiting Undergraduate Interns/ Graduate Students / Postdoctoral Researchers**:
-We are looking for undergraduate interns, graduate students, and postdoctoral researchers to research with! 
-If you are interested in doing cool multimodal learning research, please apply via this <a href="https://docs.google.com/forms/d/e/1FAIpQLSejyl3e5y_Uu-klWOyG0kGpe1UN_EeDEVSeG5DmP6AjK4LH4A/viewform" target="_blank">FORM</a> !
-(Please note that we are currently accepting applications only from Korean nationals.)
+**Recruiting M.S.&Ph.D. Students / Postdoctoral Researchers / Undergraduate Interns**:
+We are looking for students and researchers to explore multimodal physical AI & agents with us! For graduate admissions, we are currently recruiting only for the **integrated M.S./Ph.D. and Ph.D. programs**, and are not accepting new students for the standalone M.S. program. Undergraduate internships are intended for students who plan to pursue graduate study in our lab.
+<!-- We are looking for undergraduate interns, graduate students, and postdoctoral researchers to research with!  -->
+If you are interested in joining us, please apply via this <a href="https://docs.google.com/forms/d/e/1FAIpQLSejyl3e5y_Uu-klWOyG0kGpe1UN_EeDEVSeG5DmP6AjK4LH4A/viewform" target="_blank">FORM</a> !
+(Please note that we are currently accepting applications only from **Korean nationals**.)
+
+**Still considering graduate school?** Feel free to contact us at [contact us](mailto:lee.jiyoung@ewha.ac.kr) for a coffee chat, even if you have not yet made a decision.
 
 &nbsp;
 
