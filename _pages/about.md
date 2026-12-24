@@ -102,7 +102,7 @@ We are looking for students and researchers to explore multimodal physical AI & 
 If you are interested in joining us, please apply via this <a href="https://docs.google.com/forms/d/e/1FAIpQLSejyl3e5y_Uu-klWOyG0kGpe1UN_EeDEVSeG5DmP6AjK4LH4A/viewform" target="_blank">FORM</a> !
 (Please note that we are currently accepting applications only from <span style="color: #225ca2">Korean nationals</span>.)
 
-**Still considering graduate school?** Feel free to contact us at [contact us](mailto:lee.jiyoung@ewha.ac.kr) for a coffee chat, even if you have not yet made a decision.
+**Still considering graduate school?** Feel free to [contact us](mailto:lee.jiyoung@ewha.ac.kr) for a coffee chat, even if you have not yet made a decision.
 
 &nbsp;
 
