@@ -97,11 +97,10 @@ We build multimodal systems that learn with minimal supervision and perform reli
 <!-- We aim to push the boundaries of multimodal learning and create AGI that is creative, effective, and efficient. -->
 
 
-**Recruiting M.S.&Ph.D. Students / Postdoctoral Researchers / Undergraduate Interns**:
-We are looking for students and researchers to explore multimodal physical AI & agents with us! For graduate admissions, we are currently recruiting only for the **integrated M.S./Ph.D. and Ph.D. programs**, and are not accepting new students for the standalone M.S. program. Undergraduate internships are intended for students who plan to pursue graduate study in our lab.
-<!-- We are looking for undergraduate interns, graduate students, and postdoctoral researchers to research with!  -->
+**Recruiting Ph.D. Students (Integrated M.S./Ph.D. & Ph.D.) / Postdoctoral Researchers / Undergraduate Interns**:
+We are looking for students and researchers to explore multimodal physical AI & agents with us! For graduate admissions, we are currently recruiting <span style="color: #225ca2">only for the integrated M.S./Ph.D. and Ph.D. programs</span>. Undergraduate internships are intended for students who plan to pursue graduate study in our lab.
 If you are interested in joining us, please apply via this <a href="https://docs.google.com/forms/d/e/1FAIpQLSejyl3e5y_Uu-klWOyG0kGpe1UN_EeDEVSeG5DmP6AjK4LH4A/viewform" target="_blank">FORM</a> !
-(Please note that we are currently accepting applications only from **Korean nationals**.)
+(Please note that we are currently accepting applications only from <span style="color: #225ca2">Korean nationals</span>.)
 
 **Still considering graduate school?** Feel free to contact us at [contact us](mailto:lee.jiyoung@ewha.ac.kr) for a coffee chat, even if you have not yet made a decision.
 
